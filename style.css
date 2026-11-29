@@ -1,0 +1,180 @@
+/* =================================
+   MUNDO CAMIONETAS
+   LUXURY AUTOMOTIVE DESIGN
+================================= */
+
+/* CONFIGURACION GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #111111, #24211c, #111111) !important;
+    color: #eee8dc !important;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+center {
+    display: block;
+    width: 100%;
+    padding: 35px 7%;
+    margin: auto;
+}
+
+/* ENCABEZADO Y TITULOS */
+
+font[face="Georgia"] {
+    display: inline-block;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 5px;
+    color: #d4af70 !important;
+    text-shadow: 0 0 18px #b18b4b55;
+    margin-top: 20px;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #d4af70;
+    letter-spacing: 2px;
+}
+
+h2 {
+    margin-top: 45px;
+    font-size: 27px;
+}
+
+h3 {
+    margin-top: 35px;
+    font-size: 21px;
+}
+
+/* TEXTOS */
+
+p {
+    color: #c9c2b6;
+    font-size: 15px;
+    max-width: 850px;
+    margin: 12px auto;
+}
+
+/* MENU DE NAVEGACION */
+
+a {
+    display: inline-block;
+    color: #d4af70 !important;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 12px 15px;
+    margin: 5px 2px;
+    border: 1px solid #705a38;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    background: #d4af70;
+    color: #171717 !important;
+    border-color: #d4af70;
+    box-shadow: 0 0 15px #d4af7066;
+    transform: translateY(-3px);
+}
+
+/* IMAGENES */
+
+img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+    border: 2px solid #8c7047;
+    margin: 20px auto;
+    box-shadow: 0 8px 25px #00000088;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+img:hover {
+    transform: scale(1.025);
+    box-shadow: 0 12px 30px #d4af7033;
+}
+
+/* LINEAS DECORATIVAS */
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #d4af70,
+        transparent
+    );
+    margin: 35px auto;
+}
+
+/* TITULOS DORADOS */
+
+font[color="#D4AF70"],
+font[color="#d4af70"] {
+    color: #d4af70 !important;
+}
+
+/* SECCIONES */
+
+center > h2 {
+    text-transform: uppercase;
+}
+
+center > p {
+    letter-spacing: 0.4px;
+}
+
+/* EFECTOS DE PRESENTACION */
+
+::selection {
+    background: #d4af70;
+    color: #171717;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media screen and (max-width: 700px) {
+
+    center {
+        padding: 20px 4%;
+    }
+
+    font[face="Georgia"] {
+        font-size: 27px;
+        letter-spacing: 3px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    a {
+        font-size: 11px;
+        padding: 9px;
+        margin: 3px;
+    }
+
+    img {
+        max-width: 95%;
+    }
+
+    p {
+        font-size: 14px;
+    }
+}
