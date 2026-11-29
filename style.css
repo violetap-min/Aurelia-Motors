@@ -77,8 +77,8 @@ nav a.active {
 .hero {
     min-height: 470px;
     background: linear-gradient(
-        rgba(0,0,0,0.35),
-        rgba(0,0,0,0.85)
+        rgba(0,0,0,0.20),
+        rgba(0,0,0,0.45)
     ), url("portada.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
