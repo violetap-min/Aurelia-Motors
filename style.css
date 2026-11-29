@@ -1,12 +1,12 @@
-/* =================================
-   MUNDO CAMIONETAS
+/* ==================================
+   AURELIA MOTORS
    LUXURY AUTOMOTIVE DESIGN
-================================= */
-
-/* CONFIGURACION GENERAL */
+================================== */
 
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 html {
@@ -14,167 +14,282 @@ html {
 }
 
 body {
-    background: linear-gradient(135deg, #111111, #24211c, #111111) !important;
-    color: #eee8dc !important;
+    background-color: #111111;
+    color: #eee8dc;
     font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
     line-height: 1.7;
 }
 
-/* CONTENEDOR PRINCIPAL */
+/* ENCABEZADO */
 
-center {
-    display: block;
-    width: 100%;
-    padding: 35px 7%;
-    margin: auto;
+header {
+    background-color: #171717;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 1px solid #a98b59;
 }
 
-/* ENCABEZADO Y TITULOS */
-
-font[face="Georgia"] {
-    display: inline-block;
+.logo {
+    color: #d6b879;
     font-family: Georgia, serif;
-    font-size: 42px;
+    font-size: 38px;
+    letter-spacing: 6px;
+}
+
+.subtitle {
+    color: #b9ad99;
+    font-size: 11px;
     letter-spacing: 5px;
-    color: #d4af70 !important;
-    text-shadow: 0 0 18px #b18b4b55;
-    margin-top: 20px;
+    margin-top: 5px;
 }
 
-h1, h2, h3 {
-    font-family: Georgia, serif;
-    color: #d4af70;
-    letter-spacing: 2px;
+/* MENU */
+
+nav {
+    background-color: #1d1b18;
+    padding: 15px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #57462e;
 }
 
-h2 {
-    margin-top: 45px;
-    font-size: 27px;
-}
-
-h3 {
-    margin-top: 35px;
-    font-size: 21px;
-}
-
-/* TEXTOS */
-
-p {
-    color: #c9c2b6;
-    font-size: 15px;
-    max-width: 850px;
-    margin: 12px auto;
-}
-
-/* MENU DE NAVEGACION */
-
-a {
+nav a {
     display: inline-block;
-    color: #d4af70 !important;
+    color: #d6b879;
     text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
+    padding: 9px 13px;
+    font-size: 12px;
     letter-spacing: 1px;
-    padding: 12px 15px;
-    margin: 5px 2px;
-    border: 1px solid #705a38;
-    border-radius: 5px;
-    transition: all 0.3s ease;
+    transition: 0.3s;
 }
 
-a:hover {
-    background: #d4af70;
-    color: #171717 !important;
-    border-color: #d4af70;
-    box-shadow: 0 0 15px #d4af7066;
-    transform: translateY(-3px);
+nav a:hover,
+nav a.active {
+    color: #ffffff;
+    background-color: #8d7046;
+    border-radius: 4px;
 }
 
-/* IMAGENES */
+/* PORTADA */
 
-img {
-    max-width: 90%;
-    height: auto;
-    border-radius: 12px;
-    border: 2px solid #8c7047;
-    margin: 20px auto;
-    box-shadow: 0 8px 25px #00000088;
-    transition: transform 0.4s, box-shadow 0.4s;
-}
-
-img:hover {
-    transform: scale(1.025);
-    box-shadow: 0 12px 30px #d4af7033;
-}
-
-/* LINEAS DECORATIVAS */
-
-hr {
-    border: none;
-    height: 1px;
+.hero {
+    min-height: 470px;
     background: linear-gradient(
-        to right,
-        transparent,
-        #d4af70,
-        transparent
-    );
-    margin: 35px auto;
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.85)
+    ), url("imagenes/portada.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
 }
 
-/* TITULOS DORADOS */
+.hero-content {
+    max-width: 800px;
+}
 
-font[color="#D4AF70"],
-font[color="#d4af70"] {
-    color: #d4af70 !important;
+.hero h1 {
+    color: #e2c58d;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    letter-spacing: 4px;
+}
+
+.hero p {
+    color: #eee8dc;
+    margin: 18px 0 25px;
+}
+
+/* BOTONES */
+
+.btn {
+    display: inline-block;
+    background-color: #c5a46b;
+    color: #171717;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ead5a9;
+    transform: translateY(-3px);
 }
 
 /* SECCIONES */
 
-center > h2 {
-    text-transform: uppercase;
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
 }
 
-center > p {
-    letter-spacing: 0.4px;
+.section-title {
+    color: #d6b879;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 12px;
 }
 
-/* EFECTOS DE PRESENTACION */
-
-::selection {
-    background: #d4af70;
-    color: #171717;
+.section-description {
+    color: #aaa397;
+    text-align: center;
+    margin: 0 auto 40px;
+    max-width: 700px;
 }
 
-/* DISEÑO PARA CELULARES */
+/* TARJETAS */
 
-@media screen and (max-width: 700px) {
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
 
-    center {
-        padding: 20px 4%;
-    }
+.card {
+    background-color: #201e1a;
+    border: 1px solid #51432e;
+    border-radius: 7px;
+    overflow: hidden;
+    transition: 0.3s;
+}
 
-    font[face="Georgia"] {
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #d6b879;
+    box-shadow: 0 10px 30px #00000088;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #d6b879;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #bdb5a9;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* PAGINAS DE CATEGORIAS */
+
+.page-banner {
+    background: linear-gradient(135deg, #29251e, #111111);
+    padding: 65px 20px;
+    text-align: center;
+    border-bottom: 1px solid #665335;
+}
+
+.page-banner h1 {
+    color: #d6b879;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+.page-banner p {
+    color: #c4bbaa;
+    margin-top: 12px;
+}
+
+/* GALERIA */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border: 1px solid #a98b59;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #0b0b0b;
+    border-top: 1px solid #705a38;
+    text-align: center;
+    padding: 30px 15px;
+    color: #a99b84;
+    font-size: 12px;
+}
+
+footer strong {
+    color: #d6b879;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 750px) {
+
+    .logo {
         font-size: 27px;
         letter-spacing: 3px;
     }
 
-    h2 {
-        font-size: 22px;
+    .subtitle {
+        font-size: 9px;
+        letter-spacing: 3px;
     }
 
-    a {
-        font-size: 11px;
-        padding: 9px;
-        margin: 3px;
+    nav {
+        position: static;
     }
 
-    img {
-        max-width: 95%;
+    nav a {
+        font-size: 10px;
+        padding: 8px;
     }
 
-    p {
-        font-size: 14px;
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .grid,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h1 {
+        font-size: 27px;
+    }
+
+    .section {
+        padding: 45px 18px;
     }
 }
