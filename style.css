@@ -79,7 +79,7 @@ nav a.active {
     background: linear-gradient(
         rgba(0,0,0,0.35),
         rgba(0,0,0,0.85)
-    ), url("imagenes/portada.jpg") center/cover no-repeat;
+    ), url("portada.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;
