@@ -1,79 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-<title>Familiares | Aurelia Motors</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Familiares | Aurelia Motors</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+<body data-categoria="familiares">
 
-<body>
-
-<header>
-<div class="logo">AURELIA MOTORS</div>
-<div class="subtitle">EXCELLENCE IN EVERY DRIVE</div>
+<header class="barra">
+  <a class="logo" href="index.html">AURELIA MOTORS</a>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="pickups.html">Pickups</a>
+    <a href="suv.html">SUV</a>
+    <a href="todoterreno.html">Todoterreno</a>
+    <a class="activo" href="familiares.html">Familiares</a>
+    <a href="galeria.html">Galería</a>
+    <a href="favoritos.html">Favoritos</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
 </header>
 
-<nav>
-<a href="index.html">INICIO</a>
-<a href="pickups.html">PICK-UPS</a>
-<a href="suv.html">SUV</a>
-<a href="todoterreno.html">TODOTERRENO</a>
-<a class="active" href="familiares.html">FAMILIARES</a>
-<a href="galeria.html">GALERÍA</a>
-</nav>
-
-<section class="page-banner">
-<h1>CAMIONETAS FAMILIARES</h1>
-<p>Espacio, comodidad y grandes experiencias.</p>
+<section class="pagina-titulo">
+  <span class="ceja">Aurelia Motors · Colección</span>
+  <h1>Familiares</h1>
+  <p>Más espacio para disfrutar cada viaje.</p>
 </section>
 
-<section class="section">
-
-<h2 class="section-title">MODELOS FAMILIARES</h2>
-
-<p class="section-description">
-Vehículos pensados para ofrecer espacio,
-comodidad y practicidad durante los viajes.
-</p>
-
-<div class="grid">
-
-<div class="card">
-<img src="sorento.jpg">
-<div class="card-content">
-<h3>Kia Sorento</h3>
-<p>Marca: Kia</p>
-<p>Tipo: SUV familiar</p>
-<p>Ofrece espacio para pasajeros y equipaje.</p>
-</div>
-</div>
-
-<div class="card">
-<img src="highlander.jpg">
-<div class="card-content">
-<h3>Toyota Highlander</h3>
-<p>Marca: Toyota</p>
-<p>Tipo: SUV familiar</p>
-<p>Destaca por su comodidad y espacio interior.</p>
-</div>
-</div>
-
-<div class="card">
-<img src="pilot.jpg">
-<div class="card-content">
-<h3>Honda Pilot</h3>
-<p>Marca: Honda</p>
-<p>Tipo: SUV familiar</p>
-<p>Cuenta con un interior amplio para los viajes.</p>
-</div>
-</div>
-
-</div>
+<section class="seccion">
+  <div id="lista-autos" class="autos-grid"></div>
 </section>
 
-<footer>
-<strong>AURELIA MOTORS</strong>
-<p>© 2026 Aurelia Motors.</p>
+<footer class="pie">
+  © 2026 <span>Aurelia Motors</span> · Conduce hacia algo extraordinario.
 </footer>
 
+<script src="autos.js"></script>
 </body>
 </html>
