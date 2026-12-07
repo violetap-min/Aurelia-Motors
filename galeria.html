@@ -1,65 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-<title>Galería | Aurelia Motors</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería | Aurelia Motors</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+<body data-categoria="todos">
 
-<body>
-
-<header>
-<div class="logo">AURELIA MOTORS</div>
-<div class="subtitle">EXCELLENCE IN EVERY DRIVE</div>
+<header class="barra">
+  <a class="logo" href="index.html">AURELIA MOTORS</a>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="pickups.html">Pickups</a>
+    <a href="suv.html">SUV</a>
+    <a href="todoterreno.html">Todoterreno</a>
+    <a href="familiares.html">Familiares</a>
+    <a class="activo" href="galeria.html">Galería</a>
+    <a href="favoritos.html">Favoritos</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
 </header>
 
-<nav>
-<a href="index.html">INICIO</a>
-<a href="pickups.html">PICK-UPS</a>
-<a href="suv.html">SUV</a>
-<a href="todoterreno.html">TODOTERRENO</a>
-<a href="familiares.html">FAMILIARES</a>
-<a class="active" href="galeria.html">GALERÍA</a>
-</nav>
-
-<section class="page-banner">
-<h1>GALERÍA AUTOMOTRIZ</h1>
-<p>Diseño y personalidad en cada modelo.</p>
+<section class="pagina-titulo">
+  <span class="ceja">Todos nuestros modelos</span>
+  <h1>Galería de vehículos</h1>
+  <p>48 opciones para encontrar tu próximo vehículo.</p>
 </section>
 
-<section class="section">
-
-<h2 class="section-title">NUESTRA COLECCIÓN</h2>
-
-<p class="section-description">
-Una selección de vehículos de diferentes
-marcas y categorías.
-</p>
-
-<div class="gallery">
-
-<img src="ford.jpg" alt="Ford F-150">
-<img src="chevrolet.jpg" alt="Chevrolet Silverado">
-<img src="toyota.jpg" alt="Toyota Hilux">
-
-<img src="rav4.jpg" alt="Toyota RAV4">
-<img src="mazda.jpg" alt="Mazda CX-5">
-<img src="crv.jpg" alt="Honda CR-V">
-
-<img src="jeep.jpg" alt="Jeep Wrangler">
-<img src="bronco.jpg" alt="Ford Bronco">
-<img src="landcruiser.jpg" alt="Toyota Land Cruiser">
-
-<img src="sorento.jpg" alt="Kia Sorento">
-<img src="highlander.jpg" alt="Toyota Highlander">
-<img src="pilot.jpg" alt="Honda Pilot">
-
-</div>
+<section class="seccion">
+  <div id="lista-autos" class="autos-grid"></div>
 </section>
 
-<footer>
-<strong>AURELIA MOTORS</strong>
-<p>© 2026 Aurelia Motors.</p>
+<footer class="pie">
+  © 2026 <span>Aurelia Motors</span> · Conduce hacia algo extraordinario.
 </footer>
 
+<script src="autos.js"></script>
 </body>
 </html>
