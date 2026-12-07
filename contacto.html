@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Aurelia Motors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="barra">
+  <a class="logo" href="index.html">AURELIA MOTORS</a>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="pickups.html">Pickups</a>
+    <a href="suv.html">SUV</a>
+    <a href="todoterreno.html">Todoterreno</a>
+    <a href="familiares.html">Familiares</a>
+    <a href="galeria.html">Galería</a>
+    <a href="favoritos.html">Favoritos</a>
+    <a class="activo" href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<section class="pagina-titulo">
+  <span class="ceja">Estamos para ayudarte</span>
+  <h1>Contacto</h1>
+  <p>Cuéntanos qué vehículo te interesa.</p>
+</section>
+
+<section class="seccion">
+  <form class="panel-contacto"
+    action="mailto:contacto@aureliamotors.com"
+    method="post"
+    enctype="text/plain">
+
+    <label for="nombre">Nombre</label>
+    <input id="nombre" name="Nombre" required
+      placeholder="Escribe tu nombre">
+
+    <label for="correo">Correo electrónico</label>
+    <input id="correo" type="email" name="Correo"
+      required placeholder="tucorreo@ejemplo.com">
+
+    <label for="vehiculo">Vehículo de interés</label>
+    <input id="vehiculo" name="Vehiculo"
+      placeholder="Ej. Toyota RAV4">
+
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" name="Mensaje"
+      required placeholder="Escribe tu mensaje..."></textarea>
+
+    <button class="boton" type="submit">
+      Enviar consulta
+    </button>
+
+    <p class="nota">
+      Formulario demostrativo. Al enviarlo se abrirá
+      la aplicación de correo de tu dispositivo.
+    </p>
+  </form>
+</section>
+
+<footer class="pie">
+  © 2026 <span>Aurelia Motors</span> · Conduce hacia algo extraordinario.
+</footer>
+
+<script>
+  const parametros = new URLSearchParams(location.search);
+  const auto = parametros.get("auto");
+
+  if (auto) {
+    document.getElementById("vehiculo").value = auto;
+  }
+</script>
+
+<script src="autos.js"></script>
+</body>
+</html>
