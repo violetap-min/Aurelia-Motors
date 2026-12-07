@@ -1,92 +1,76 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-<title>Aurelia Motors | Inicio</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia Motors | Inicio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-<div class="logo">AURELIA MOTORS</div>
-<div class="subtitle">EXCELLENCE IN EVERY DRIVE</div>
+<header class="barra">
+  <a class="logo" href="index.html">AURELIA MOTORS</a>
+  <nav>
+    <a class="activo" href="index.html">Inicio</a>
+    <a href="pickups.html">Pickups</a>
+    <a href="suv.html">SUV</a>
+    <a href="todoterreno.html">Todoterreno</a>
+    <a href="familiares.html">Familiares</a>
+    <a href="galeria.html">Galería</a>
+    <a href="favoritos.html">Favoritos</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
 </header>
 
-<nav>
-<a class="active" href="index.html">INICIO</a>
-<a href="pickups.html">PICK-UPS</a>
-<a href="suv.html">SUV</a>
-<a href="todoterreno.html">TODOTERRENO</a>
-<a href="familiares.html">FAMILIARES</a>
-<a href="galeria.html">GALERÍA</a>
-</nav>
+<main>
+  <section class="hero">
+    <div class="hero-contenido">
+      <span class="ceja">Elegancia · potencia · libertad</span>
+      <h1>Encuentra el vehículo que va contigo.</h1>
+      <p>
+        Explora nuestra selección de pickups, SUV,
+        todoterrenos y vehículos familiares.
+        En Aurelia Motors, tu próximo camino comienza aquí.
+      </p>
+      <a class="boton" href="galeria.html">Explorar vehículos</a>
+    </div>
+  </section>
 
-<section class="hero">
-<div class="hero-content">
-<h1>DESCUBRE LA EXCELENCIA</h1>
+  <section class="seccion">
+    <div class="encabezado">
+      <span class="ceja">Descubre nuestra colección</span>
+      <h2>Encuentra tu categoría</h2>
+      <p>Vehículos para cada estilo de vida.</p>
+    </div>
 
-<p>
-Elegancia, potencia y personalidad.
-Conoce nuestra selección de camionetas.
-</p>
+    <div class="categorias">
+      <a class="categoria-card" href="pickups.html">
+        <h3>Pickups</h3>
+        <p>Fuerza, capacidad y versatilidad para cualquier desafío.</p>
+      </a>
 
-<a class="btn" href="galeria.html">
-EXPLORAR MODELOS
-</a>
-</div>
-</section>
+      <a class="categoria-card" href="suv.html">
+        <h3>SUV</h3>
+        <p>Comodidad, tecnología y espacio para cada aventura.</p>
+      </a>
 
-<section class="section">
+      <a class="categoria-card" href="todoterreno.html">
+        <h3>Todoterreno</h3>
+        <p>Explora nuevos caminos con espíritu aventurero.</p>
+      </a>
 
-<h2 class="section-title">
-BIENVENIDO A AURELIA MOTORS
-</h2>
+      <a class="categoria-card" href="familiares.html">
+        <h3>Familiares</h3>
+        <p>Espacio y comodidad para compartir el camino.</p>
+      </a>
+    </div>
+  </section>
+</main>
 
-<p class="section-description">
-Un espacio dedicado a descubrir camionetas de
-diferentes estilos, marcas y características.
-Encuentra inspiración para tu próximo viaje.
-</p>
-
-<h2 class="section-title">MODELOS DESTACADOS</h2>
-
-<div class="grid">
-
-<div class="card">
-<img src="ford.jpg">
-<div class="card-content">
-<h3>Ford F-150</h3>
-<p>Una pick-up reconocida por su versatilidad y capacidad.</p>
-<a class="btn" href="pickups.html">DESCUBRIR</a>
-</div>
-</div>
-
-<div class="card">
-<img src="rav4.jpg">
-<div class="card-content">
-<h3>Toyota RAV4</h3>
-<p>Una SUV que combina comodidad y practicidad.</p>
-<a class="btn" href="suv.html">DESCUBRIR</a>
-</div>
-</div>
-
-<div class="card">
-<img src="jeep.jpg">
-<div class="card-content">
-<h3>Jeep Wrangler</h3>
-<p>Un vehículo con espíritu aventurero y todoterreno.</p>
-<a class="btn" href="todoterreno.html">DESCUBRIR</a>
-</div>
-</div>
-
-</div>
-</section>
-
-<footer>
-<strong>AURELIA MOTORS</strong>
-<p>Elegancia y potencia en cada camino.</p>
-<p>© 2026 Aurelia Motors. Todos los derechos reservados.</p>
+<footer class="pie">
+  © 2026 <span>Aurelia Motors</span> · Conduce hacia algo extraordinario.
 </footer>
 
+<script src="autos.js"></script>
 </body>
 </html>
