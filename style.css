@@ -324,3 +324,25 @@ nav a.activo {
     font-size: 34px;
   }
 }
+/* CONTADOR DE VISITAS */
+.contador-visitas {
+    text-align: center;
+    padding: 25px;
+    margin: 30px auto;
+    color: #d6b36a;
+    border-top: 1px solid #8c713d;
+}
+
+.contador-visitas p {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.contador-visitas .counterapi {
+    min-height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
