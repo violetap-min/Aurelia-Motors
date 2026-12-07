@@ -10,7 +10,7 @@ const autos = [
   {id:8,categoria:"pickups",nombre:"Toyota Tacoma",imagen:"toyota-tacoma.jpeg",tipo:"Pickup",detalle:"Aventura / doble cabina",precio:"Desde $780,000 MXN"},
   {id:9,categoria:"pickups",nombre:"Chevrolet Colorado",imagen:"chevrolet-colorado.jpeg",tipo:"Pickup",detalle:"Mediana / tecnología",precio:"Desde $690,000 MXN"},
   {id:10,categoria:"pickups",nombre:"Nissan Titan",imagen:"nissan-titan.jpeg",tipo:"Pickup",detalle:"Gran tamaño / fuerza",precio:"Desde $980,000 MXN"},
-  {id:11,categoria:"pickups",nombre:"Mitsubishi L200",imagen:"mitsubishi-l200.jpeg",tipo:"Pickup",detalle:"Trabajo / doble cabina",precio:"Desde $570,000 MXN"},
+  {id:11,categoria:"pickups",nombre:"Mitsubishi L200",imagen:"mitsubishi-1200.jpeg",tipo:"Pickup",detalle:"Trabajo / doble cabina",precio:"Desde $570,000 MXN"},
   {id:12,categoria:"pickups",nombre:"Volkswagen Amarok",imagen:"volkswagen-amarok.jpeg",tipo:"Pickup",detalle:"Diseño / confort",precio:"Desde $850,000 MXN"},
 
   // SUV
