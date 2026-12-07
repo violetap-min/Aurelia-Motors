@@ -1,79 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-<title>SUV | Aurelia Motors</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUV | Aurelia Motors</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+<body data-categoria="suv">
 
-<body>
-
-<header>
-<div class="logo">AURELIA MOTORS</div>
-<div class="subtitle">EXCELLENCE IN EVERY DRIVE</div>
+<header class="barra">
+  <a class="logo" href="index.html">AURELIA MOTORS</a>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="pickups.html">Pickups</a>
+    <a class="activo" href="suv.html">SUV</a>
+    <a href="todoterreno.html">Todoterreno</a>
+    <a href="familiares.html">Familiares</a>
+    <a href="galeria.html">Galería</a>
+    <a href="favoritos.html">Favoritos</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
 </header>
 
-<nav>
-<a href="index.html">INICIO</a>
-<a href="pickups.html">PICK-UPS</a>
-<a class="active" href="suv.html">SUV</a>
-<a href="todoterreno.html">TODOTERRENO</a>
-<a href="familiares.html">FAMILIARES</a>
-<a href="galeria.html">GALERÍA</a>
-</nav>
-
-<section class="page-banner">
-<h1>CAMIONETAS SUV</h1>
-<p>Diseño, comodidad y versatilidad.</p>
+<section class="pagina-titulo">
+  <span class="ceja">Aurelia Motors · Colección</span>
+  <h1>SUV</h1>
+  <p>Diseño, comodidad y tecnología para cada trayecto.</p>
 </section>
 
-<section class="section">
-
-<h2 class="section-title">MODELOS SUV</h2>
-
-<p class="section-description">
-Descubre vehículos que combinan espacio,
-tecnología y comodidad para cada recorrido.
-</p>
-
-<div class="grid">
-
-<div class="card">
-<img src="rav4.jpg">
-<div class="card-content">
-<h3>Toyota RAV4</h3>
-<p>Marca: Toyota</p>
-<p>Tipo: SUV</p>
-<p>Una opción versátil para la ciudad y los viajes.</p>
-</div>
-</div>
-
-<div class="card">
-<img src="mazda.jpg">
-<div class="card-content">
-<h3>Mazda CX-5</h3>
-<p>Marca: Mazda</p>
-<p>Tipo: SUV</p>
-<p>Destaca por su diseño exterior y comodidad interior.</p>
-</div>
-</div>
-
-<div class="card">
-<img src="crv.jpg">
-<div class="card-content">
-<h3>Honda CR-V</h3>
-<p>Marca: Honda</p>
-<p>Tipo: SUV</p>
-<p>Ofrece espacio y practicidad para diferentes recorridos.</p>
-</div>
-</div>
-
-</div>
+<section class="seccion">
+  <div id="lista-autos" class="autos-grid"></div>
 </section>
 
-<footer>
-<strong>AURELIA MOTORS</strong>
-<p>© 2026 Aurelia Motors.</p>
+<footer class="pie">
+  © 2026 <span>Aurelia Motors</span> · Conduce hacia algo extraordinario.
 </footer>
 
+<script src="autos.js"></script>
 </body>
 </html>
