@@ -36,7 +36,7 @@ const autos = [
   {id:30,categoria:"todoterreno",nombre:"Mercedes-Benz Clase G",imagen:"mercedes-clase-g.jpeg",tipo:"Todoterreno",detalle:"Lujo / 4x4",precio:"Desde $4,000,000 MXN"},
   {id:31,categoria:"todoterreno",nombre:"Jeep Gladiator",imagen:"jeep-gladiator.jpeg",tipo:"Todoterreno",detalle:"Pickup 4x4 / aventura",precio:"Desde $1,250,000 MXN"},
   {id:32,categoria:"todoterreno",nombre:"Toyota 4Runner TRD Pro",imagen:"toyota-4runner-trd.jpeg",tipo:"Todoterreno",detalle:"Preparación off-road",precio:"Desde $1,150,000 MXN"},
-  {id:33,categoria:"todoterreno",nombre:"Ford Bronco Raptor",imagen:"ford-bronco-raptor.jpeg",tipo:"Todoterreno",detalle:"Alto desempeño off-road",precio:"Desde $1,900,000 MXN"},
+  {id:33,categoria:"todoterreno",nombre:"Ford Bronco Raptor",imagen:"ford-broco-raptor.jpeg",tipo:"Todoterreno",detalle:"Alto desempeño off-road",precio:"Desde $1,900,000 MXN"},
   {id:34,categoria:"todoterreno",nombre:"INEOS Grenadier",imagen:"ineos-grenadier.jpeg",tipo:"Todoterreno",detalle:"Diseño utilitario / 4x4",precio:"Desde $1,800,000 MXN"},
   {id:35,categoria:"todoterreno",nombre:"Lexus GX",imagen:"lexus-gx.jpeg",tipo:"Todoterreno",detalle:"Lujo / capacidad 4x4",precio:"Desde $1,700,000 MXN"},
   {id:36,categoria:"todoterreno",nombre:"Jeep Grand Cherokee Trailhawk",imagen:"jeep-grand-cherokee.jpeg",tipo:"Todoterreno",detalle:"Confort / aventura",precio:"Desde $1,250,000 MXN"},
