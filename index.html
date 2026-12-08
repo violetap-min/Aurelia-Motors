@@ -72,29 +72,36 @@
 </footer>
 
 <script src="autos.js"></script>
+
+<!-- CONTADOR DE VISITAS -->
 <div class="contador-visitas">
     <p>VISITAS A AURELIA MOTORS</p>
-    <h2 id="view-count">Cargando...</h2>
+    <div id="contador-numero">Cargando...</div>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/counterapi/dist/counter.browser.min.js"></script>
+<script>
+window.goatcounter = {
+    no_onload: false
+};
+</script>
+
+<script data-goatcounter="https://violeta.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
 
 <script>
-document.addEventListener('DOMContentLoaded', function() {
-    const counter = new Counter({
-        workspace: 'TU-ESPACIO'
-    });
-
-    counter.up('visitas-totales')
-        .then(result => {
-            document.getElementById('view-count').textContent = result.value;
-        })
-        .catch(error => {
-            console.error('Error:', error);
-            document.getElementById('view-count').textContent =
-                'No disponible';
+function mostrarVisitas() {
+    if (window.goatcounter && window.goatcounter.visit_count) {
+        window.goatcounter.visit_count({
+            append: '#contador-numero',
+            path: 'TOTAL',
+            no_branding: true
         });
-});
+    } else {
+        setTimeout(mostrarVisitas, 500);
+    }
+}
+mostrarVisitas();
 </script>
+
 </body>
 </html>
