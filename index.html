@@ -73,11 +73,44 @@
 
 <script src="autos.js"></script>
 
+
 <!-- CONTADOR DE VISITAS -->
 <div class="contador-visitas">
     <p>VISITAS A AURELIA MOTORS</p>
-    <div id="contador-numero">Cargando...</div>
+
+    <div id="contador-numero">
+        Cargando...
+    </div>
 </div>
+
+<style>
+.contador-visitas {
+    text-align: center;
+    padding: 30px 15px;
+    background: #111214;
+    border-top: 1px solid #d6b36a;
+}
+
+.contador-visitas p {
+    color: #d6b36a;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+#contador-numero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contador-numero iframe {
+    border: 1px solid #d6b36a !important;
+    border-radius: 10px;
+    background: #252525;
+}
+</style>
 
 <script>
 window.goatcounter = {
@@ -85,21 +118,28 @@ window.goatcounter = {
 };
 </script>
 
-<script data-goatcounter="https://violeta.goatcounter.com/count"
-        async src="https://gc.zgo.at/count.js"></script>
+<script
+    data-goatcounter="https://violeta.goatcounter.com/count"
+    async
+    src="https://gc.zgo.at/count.js">
+</script>
 
 <script>
 function mostrarVisitas() {
-    if (window.goatcounter && window.goatcounter.visit_count) {
+    if (window.goatcounter &&
+        window.goatcounter.visit_count) {
+
         window.goatcounter.visit_count({
             append: '#contador-numero',
             path: 'TOTAL',
             no_branding: true
         });
+
     } else {
         setTimeout(mostrarVisitas, 500);
     }
 }
+
 mostrarVisitas();
 </script>
 
