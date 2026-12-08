@@ -72,21 +72,29 @@
 </footer>
 
 <script src="autos.js"></script>
-  <!-- CONTADOR DE VISITAS -->
 <div class="contador-visitas">
     <p>VISITAS A AURELIA MOTORS</p>
-
-    <div class="counterapi"
-         ns="aurelia-motors"
-         key="visitas-totales"
-         label="visitas"
-         icon="eye"
-         color="#d6b36a"
-         bg="#252525"
-         noLink="true">
-    </div>
+    <h2 id="view-count">Cargando...</h2>
 </div>
 
-<script src="https://counterapi.com/c.js?ns=aurelia-motors" async></script>
+<script src="https://cdn.jsdelivr.net/npm/counterapi/dist/counter.browser.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const counter = new Counter({
+        workspace: 'TU-ESPACIO'
+    });
+
+    counter.up('visitas-totales')
+        .then(result => {
+            document.getElementById('view-count').textContent = result.value;
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            document.getElementById('view-count').textContent =
+                'No disponible';
+        });
+});
+</script>
 </body>
 </html>
